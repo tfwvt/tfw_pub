@@ -335,25 +335,6 @@ window.TF_PROJECTS = [
     images: [['img/work/vpr-ad.webp', 'Campaign ads in context']]
   },
   {
-    slug: 'scudder',
-    client: 'Scudder Parker for Governor',
-    title: 'Statewide campaign website',
-    category: 'sites',
-    years: '2007 \u2013 2008',
-    role: 'Web design, development & database',
-    summary: 'A database-driven campaign site for a Vermont gubernatorial race: news, blog, photo galleries, video and volunteer sign-ups.',
-    body: [
-      'Campaigns move fast. We built Scudder Parker’s site on a database-backed CMS so the team could post news, blog entries, trail photos and video the same day, from anywhere on the trail.'
-    ],
-    highlights: ['Database-driven content management', 'Photo gallery and video pages', 'Campaign blog'],
-    tags: ['Political', 'CMS', 'MySQL'],
-    images: [
-      ['img/work/scudder-home.webp', 'Homepage'],
-      ['img/work/scudder-gallery.webp', 'Campaign photos'],
-      ['img/work/scudder-video.webp', 'Video page']
-    ]
-  },
-  {
     slug: 'ift',
     client: 'Resourceful Recordings · IFT',
     title: 'Conference session archive for IFT 2009',
