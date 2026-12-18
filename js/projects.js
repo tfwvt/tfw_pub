@@ -145,30 +145,6 @@ window.TF_PROJECTS = [
     ]
   },
   {
-    slug: 'intrepid',
-    client: 'Intrepid Sea, Air & Space Museum',
-    title: 'Exploreum interactives',
-    category: 'exhibits',
-    years: '',
-    role: 'Interactive exhibits, with Moey, Inc.',
-    summary: 'Hands-on interactives for the Exploreum hall, including the Buoyancy station — named one of NYC’s 20 best museum exhibits for kids by Time Out New York Kids.',
-    body: [
-      'The Intrepid’s Exploreum hall was featured in Time Out New York Kids’ “NYC Museums: 20 Best Exhibits for Kids”.',
-      'Numerous interactives fill the hall, including the Buoyancy interactive, where visitors experiment with how ships stay afloat.'
-    ],
-    highlights: [
-      'Featured in Time Out NY Kids’ 20 best museum exhibits for kids',
-      'Physical controls paired with real-time on-screen simulation'
-    ],
-    tags: ['Interactive exhibits', 'Simulation'],
-    credit: 'Photos courtesy of Moey, Inc.',
-    images: [
-      ['img/work/intrepid-buoyancy.webp', 'Buoyancy interactive'],
-      ['img/work/intrepid-visitors.webp', 'Exploreum interactive station'],
-      ['img/work/intrepid-hall.webp', 'The Exploreum hall']
-    ]
-  },
-  {
     slug: 'jaha',
     client: 'Johnstown Area Heritage Association',
     title: 'Virtual Mold Making in a steel-mill exhibit',
