@@ -17,7 +17,8 @@ Promotional website for **Triggerfish Interactive**: a static, multi-page portfo
 ## Structure
 
 - `css/styles.css`: design tokens (Triggerfish teal and lime), light and dark themes, layout and components
-- `js/main.js`: theme toggle, mobile nav, scroll reveal, hero parallax, work filters, project dialog, image zoom, contact form
+- `js/main.js`: theme toggle, mobile nav, scroll reveal, work filters, project dialog, image zoom, contact form
+- `fishbowl/`: **a copy** of the fishbowl project (`index.html` and `fonts/`), shown in the home-page hero in an iframe with `?embed=1`. Don't edit it here: change the fishbowl project and run its copy script, which overwrites this folder.
 - `js/projects.js`: **portfolio data**. Each project's title, copy, highlights, tags and gallery images live here.
 - `img/work/`: optimized WebP images. `*-card.webp` files are 720×540 crops used on cards.
 - `img/favicon.svg`: the Triggerfish "T" mark, redrawn as SVG; also used as the header logo
