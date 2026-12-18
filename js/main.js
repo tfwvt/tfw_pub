@@ -70,27 +70,6 @@
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
 
-  // Hero: subtle pointer parallax on the layered screens
-  const visual = document.querySelector('.hero-visual');
-  if (visual && !reduceMotion && window.matchMedia('(pointer: fine)').matches) {
-    const layers = [...visual.querySelectorAll('[data-depth]')];
-    const base = layers.map((el) => getComputedStyle(el).transform);
-    let frame = 0;
-    visual.closest('.hero').addEventListener('pointermove', (e) => {
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(() => {
-        const r = visual.getBoundingClientRect();
-        const x = (e.clientX - (r.left + r.width / 2)) / r.width;
-        const y = (e.clientY - (r.top + r.height / 2)) / r.height;
-        layers.forEach((el, i) => {
-          const d = Number(el.dataset.depth);
-          const t = base[i] === 'none' ? '' : base[i];
-          el.style.transform = `translate3d(${(-x * d).toFixed(1)}px, ${(-y * d).toFixed(1)}px, 0) ${t}`;
-        });
-      });
-    });
-  }
-
   // Work page: category filters with counts
   const filters = document.querySelectorAll('.filter');
   const projectCards = document.querySelectorAll('.project-grid .project[data-category]');
