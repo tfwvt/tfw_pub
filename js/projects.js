@@ -56,14 +56,10 @@ window.TF_PROJECTS = [
     ],
     tags: ['WordPress', 'IA & UX', 'Help center', 'UI design'],
     images: [
+      ['img/work/ecaring-caretracker.webp', 'CareTracker touchscreen UI'],
       ['img/work/ecaring-site.webp', 'Marketing website — full page'],
       ['img/work/ecaring-help.webp', 'Help portal'],
-      ['img/work/ecaring-wordpress.webp', 'WordPress CMS'],
-      ['img/work/ecaring-caretracker.webp', 'CareTracker touchscreen UI'],
-      ['img/work/ecaring-sitemap.webp', 'Information architecture'],
-      ['img/work/ecaring-architecture.webp', 'Platform architecture diagram'],
-      ['img/work/ecaring-wiki.webp', 'Internal wiki'],
-      ['img/work/ecaring-gsuite.webp', 'Google Workspace administration']
+      ['img/work/ecaring-architecture.webp', 'Platform architecture diagram']
     ]
   },
   {
