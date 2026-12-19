@@ -327,6 +327,7 @@ strong { font-weight: 600; }
 }
 
 /* ---------- Buttons & links ---------- */
+.btn[hidden] { display: none; }
 .btn {
   display: inline-flex;
   align-items: center;

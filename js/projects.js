@@ -274,11 +274,10 @@ window.TF_PROJECTS = [
     body: [
       'Whisperings Solo Piano Radio wanted listeners to stay with the music. We designed and built a compact player that shows the current track and album, lists previous songs with links to buy, and invites listeners to sign up for PureStream — an ad-free, members-only stream with more playlist features.'
     ],
-    highlights: ['Now-playing and track-history display', 'Member login and subscription upsell', 'Pop-out player that keeps playing while you browse'],
+    highlights: ['Now-playing and track-history display', 'Member login and subscription upsell', 'Pop-out player that keeps playing while you browse', 'Online radio station streaming media integration using SAM Broadcaster and StreamGuys feeds'],
     tags: ['Audio streaming', 'Membership', 'UI'],
     images: [
       ['img/work/purestream-player.webp', 'Free player'],
-      ['img/work/purestream-member.webp', 'Members’ player'],
       ['img/work/purestream-login.webp', 'Login and sign-up']
     ]
   },
