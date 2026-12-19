@@ -327,7 +327,9 @@ strong { font-weight: 600; }
 }
 
 /* ---------- Buttons & links ---------- */
-.btn[hidden] { display: none; }
+.btn[hidden],
+.stage-nav[hidden],
+.dialog-thumbs[hidden] { display: none !important; }
 .btn {
   display: inline-flex;
   align-items: center;

@@ -199,6 +199,26 @@ window.TF_PROJECTS = [
     ]
   },
   {
+    slug: 'rockhall-jukebox',
+    client: 'Rock and Roll Hall of Fame and Museum · AT&T',
+    title: 'A streaming jukebox with 27,000 songs',
+    category: 'exhibits',
+    years: '1998',
+    role: 'Kiosk software, streaming & screen design',
+    summary: 'A streaming media jukebox exhibit, sponsored by AT&T, where visitors could listen to virtually any song recorded by the Hall of Fame’s inductees.',
+    body: [
+      'When the Rock and Roll Hall of Fame and Museum in Cleveland opened its expanded Hall of Fame in April 1998, the new space included a jukebox unlike any other: a computerized kiosk where visitors could listen to virtually any song recorded by the inductees.',
+      'AT&T sponsored the new Hall, and its audio compression technology made the 27,000-song library possible, years before streaming music became an everyday thing.'
+    ],
+    highlights: [
+      'A library of 27,000 songs',
+      'Music from across the Hall of Fame’s inductees',
+      'Built on AT&T audio compression technology'
+    ],
+    tags: ['Streaming media', 'Kiosk', 'Exhibit'],
+    images: [['img/work/rockhall-jukebox.webp', 'The jukebox idea (illustration)']]
+  },
+  {
     slug: 'cowgirl',
     client: 'National Cowgirl Museum & Hall of Fame',
     title: 'Honoree kiosks with a curator-friendly database',
@@ -268,6 +288,28 @@ window.TF_PROJECTS = [
       ['img/work/train-signs-2.webp', 'Score feedback'],
       ['img/work/train-signs-3.webp', 'Gameplay']
     ]
+  },
+  {
+    slug: 'knows-your-name',
+    client: 'Fisher-Price',
+    title: 'Elmo Knows Your Name: setup tools for a talking toy',
+    category: 'media',
+    years: '2005',
+    role: 'Installation & setup tools',
+    summary: 'The installation and setup tools that let Elmo, and Pooh in Pooh Knows Your Name, say a child’s own name when talking to them.',
+    body: [
+      'Elmo Knows Your Name and Pooh Knows Your Name are plush dolls that talk to a child by name. We made the installation and setup tools that get the name from a family’s computer into the doll.',
+      'Parents installed the program from a CD-ROM, picked from a list of more than 15,000 names, and added details like a birthday or favorite color. Then they connected the doll with a USB cable and downloaded the settings, and could come back to change them at any time.'
+    ],
+    highlights: [
+      'Guided installation from CD-ROM',
+      'More than 15,000 names to choose from',
+      'Step-by-step personalization, from favorite color to songs, stories, games and a daily planner',
+      'Settings downloaded to the doll over USB',
+      'Made for both the Elmo and Pooh dolls'
+    ],
+    tags: ['Desktop software', 'Connected toy', 'Personalization'],
+    images: [['img/work/knows-your-name.webp', 'How it worked: install, personalize, download (illustration)']]
   },
   {
     slug: 'phoebetv',
