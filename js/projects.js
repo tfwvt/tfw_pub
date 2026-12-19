@@ -89,6 +89,32 @@ window.TF_PROJECTS = [
     ]
   },
   {
+    slug: 'ireach',
+    client: 'Scholastic',
+    title: 'iReAch: a learning management system for reading',
+    category: 'web',
+    years: '2001',
+    role: 'Web application development',
+    summary: 'A web-based system for grades 2–8: students read real books and take tests online, and teachers see scores, reports and what to assign next.',
+    body: [
+      'iReAch was Scholastic’s subscription service for building reading skills in grades 2 through 8. Students chose from hundreds of real books, then took an online test matched to their grade level, from the classroom, the library or home.',
+      'Tests were scored right away. Teachers could follow each student’s progress, assign books and grade written answers online, while reports showed how a class or a whole school was doing.'
+    ],
+    highlights: [
+      'Online tests covering 39 comprehension and vocabulary skills, with immediate scoring',
+      'Book recommendations based on each student’s results',
+      'Reports by student, group, class, grade and school',
+      'Separate student, teacher and administrator areas'
+    ],
+    tags: ['Learning management', 'Online testing', 'Reporting'],
+    images: [
+      ['img/work/ireach-teacher.webp', 'Teacher’s performance overview'],
+      ['img/work/ireach-books.webp', 'Find a Book, for second and third graders'],
+      ['img/work/ireach-results.webp', 'Student test results'],
+      ['img/work/ireach-report.webp', 'Class skills summary']
+    ]
+  },
+  {
     slug: 'kidtropolis',
     client: 'Children’s Museum of Houston',
     title: 'Kidtropolis: a kid-sized city with a working bank',
