@@ -115,6 +115,25 @@ window.TF_PROJECTS = [
     ]
   },
   {
+    slug: 'longman-reading',
+    client: 'Pearson Education',
+    title: 'Longman Reading Online',
+    category: 'web',
+    years: 'Early 2000s',
+    role: 'Design & programming',
+    summary: 'Online training materials for learning English through reading, made for Pearson Education in the early 2000s.',
+    body: [
+      'Longman Reading Online was a set of online training materials for people learning English, with reading at its center. We designed and programmed it for Pearson Education, the publisher behind the Longman name, in the early 2000s.',
+      'It moved reading practice from the printed page to the web browser.'
+    ],
+    highlights: [
+      'English reading materials delivered online',
+      'Made for learners to use in a web browser'
+    ],
+    tags: ['E-learning', 'Reading', 'Language learning'],
+    images: [['img/work/longman-reading.webp', 'An online reading lesson (illustration)']]
+  },
+  {
     slug: 'kidtropolis',
     client: 'Children’s Museum of Houston',
     title: 'Kidtropolis: a kid-sized city with a working bank',
