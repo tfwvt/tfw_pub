@@ -322,12 +322,13 @@ window.TF_PROJECTS = [
     category: 'media',
     years: '1995 – 1998',
     role: 'Design & programming',
-    summary: 'Promotional CD-ROMs for ABC’s programs, designed and programmed for distribution to the press from 1995 to 1998.',
+    summary: 'A long run of promotional CD-ROMs highlighting ABC’s productions and specials, designed and programmed for the press from 1995 to 1998.',
     body: [
-      'Every TV season brings a wave of photos, program notes and clips that editors need before a show airs. From 1995 to 1998 we designed and programmed promotional CD-ROMs for ABC, back when most press kits still arrived as folders of prints and paper.',
+      'Every TV season brings a wave of photos, program notes and clips that editors need before a show airs. From 1995 to 1998 we designed and programmed a long run of CD-ROMs highlighting ABC’s productions and specials, back when most press kits still arrived as folders of prints and paper.',
       'The discs put that material in one place, where an editor could look through it on a computer and pull out what a story needed.'
     ],
     highlights: [
+      'Many discs over several years, for productions and specials',
       'High-resolution program photography',
       'Production notes and biographies',
       'Video clips to preview on screen'
