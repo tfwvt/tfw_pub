@@ -269,7 +269,7 @@ window.TF_PROJECTS = [
     title: 'Streaming radio player with member accounts',
     category: 'media',
     years: '',
-    role: 'Player design & development',
+    role: 'Set up online streaming radio station with auto-customized playlists; streaming player design & development',
     summary: 'A pop-out streaming player for an internet radio station, with now-playing info, track history, buy links and a members-only ad-free stream.',
     body: [
       'Whisperings Solo Piano Radio wanted listeners to stay with the music. We designed and built a compact player that shows the current track and album, lists previous songs with links to buy, and invites listeners to sign up for PureStream — an ad-free, members-only stream with more playlist features.'
