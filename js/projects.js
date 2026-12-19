@@ -316,6 +316,27 @@ window.TF_PROJECTS = [
     ]
   },
   {
+    slug: 'smithsonian-150',
+    client: 'Smithsonian Institution',
+    title: 'Smithsonian 150th anniversary CD-ROM',
+    category: 'media',
+    years: '1996',
+    role: 'Design & programming',
+    summary: 'An interactive guide to the treasures of America’s Smithsonian, with millions of copies distributed along with Macintosh computers.',
+    body: [
+      'For its 150th anniversary in 1996, the Smithsonian sent some of its best-known treasures around the country in a traveling exhibition, America’s Smithsonian. The official multimedia guide, “150 Years of America’s Smithsonian: Discovering, Imagining, Remembering”, put the exhibition on a CD-ROM.',
+      'People could explore the objects from the tour at home on a Mac or PC, with photography, animation, audio and video. Millions of copies were distributed along with Macintosh computers.'
+    ],
+    highlights: [
+      'Photos of all 336 objects on the anniversary tour',
+      'Animation, audio and video alongside the photography',
+      'Ran on both Mac and PC',
+      'Millions of copies distributed with Macintosh computers'
+    ],
+    tags: ['CD-ROM', 'Multimedia', 'Museum'],
+    images: [['img/work/smithsonian-150.webp', '150 years on one disc (illustration)']]
+  },
+  {
     slug: 'knows-your-name',
     client: 'Fisher-Price',
     title: 'Elmo Knows Your Name: setup tools for a talking toy',
