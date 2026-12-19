@@ -316,6 +316,26 @@ window.TF_PROJECTS = [
     ]
   },
   {
+    slug: 'abc-press',
+    client: 'ABC Television Network',
+    title: 'CD-ROM press kits for network TV',
+    category: 'media',
+    years: '1995 – 1998',
+    role: 'Design & programming',
+    summary: 'Promotional CD-ROMs for ABC’s programs, designed and programmed for distribution to the press from 1995 to 1998.',
+    body: [
+      'Every TV season brings a wave of photos, program notes and clips that editors need before a show airs. From 1995 to 1998 we designed and programmed promotional CD-ROMs for ABC, back when most press kits still arrived as folders of prints and paper.',
+      'The discs put that material in one place, where an editor could look through it on a computer and pull out what a story needed.'
+    ],
+    highlights: [
+      'High-resolution program photography',
+      'Production notes and biographies',
+      'Video clips to preview on screen'
+    ],
+    tags: ['CD-ROM', 'Broadcast TV', 'Promotion'],
+    images: [['img/work/abc-press.webp', 'A press kit on CD-ROM (illustration)']]
+  },
+  {
     slug: 'smithsonian-150',
     client: 'Smithsonian Institution',
     title: 'Smithsonian 150th anniversary CD-ROM',
