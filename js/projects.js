@@ -115,23 +115,24 @@ window.TF_PROJECTS = [
     ]
   },
   {
-    slug: 'longman-reading',
+    slug: 'longman-english-success',
     client: 'Pearson Education',
-    title: 'Longman Reading Online',
+    title: 'Longman English Success: online English courses',
     category: 'web',
     years: 'Early 2000s',
     role: 'Design & programming',
-    summary: 'Online training materials for learning English through reading, made for Pearson Education in the early 2000s.',
+    summary: 'Online courses for adults learning English, from beginning to advanced, made for Pearson Education in the early 2000s.',
     body: [
-      'Longman Reading Online was a set of online training materials for people learning English, with reading at its center. We designed and programmed it for Pearson Education, the publisher behind the Longman name, in the early 2000s.',
-      'It moved reading practice from the printed page to the web browser.'
+      'Longman English Success was the online course division of Pearson Education’s English language teaching group. Its courses let adults keep learning English beyond the classroom, on their own, at a distance or alongside a class.',
+      'We designed and programmed online training materials for it. The planned suite covered general English at several levels, Business English, and preparation for the TOEFL and TOEIC exams.'
     ],
     highlights: [
-      'English reading materials delivered online',
-      'Made for learners to use in a web browser'
+      'Online training materials for adults learning English',
+      'For beginning, intermediate and advanced students',
+      'Made for self-study, distance learning or use with a class'
     ],
-    tags: ['E-learning', 'Reading', 'Language learning'],
-    images: [['img/work/longman-reading.webp', 'An online reading lesson (illustration)']]
+    tags: ['E-learning', 'Language learning', 'Online courses'],
+    images: [['img/work/longman-english-success.webp', 'An online English lesson (illustration)']]
   },
   {
     slug: 'kidtropolis',
