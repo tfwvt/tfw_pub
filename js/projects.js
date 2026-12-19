@@ -135,6 +135,25 @@ window.TF_PROJECTS = [
     images: [['img/work/longman-english-success.webp', 'An online English lesson (illustration)']]
   },
   {
+    slug: 'theknot-publishing',
+    client: 'The Knot',
+    title: 'Online publishing system for TheKnot.com',
+    category: 'web',
+    years: '',
+    role: 'Design & programming',
+    summary: 'The system behind the pages: an online publishing system for one of the web’s best-known wedding sites.',
+    body: [
+      'The Knot started in 1996 and grew into one of the web’s best-known places to plan a wedding. A site like that runs on a steady supply of new articles and ideas.',
+      'We designed and programmed the online publishing system for TheKnot.com, the tool for getting that content onto the site.'
+    ],
+    highlights: [
+      'A publishing system that runs online',
+      'Made for a busy, content-driven site'
+    ],
+    tags: ['Publishing system', 'Web application', 'Media'],
+    images: [['img/work/theknot-publishing.webp', 'From editor to published page (illustration)']]
+  },
+  {
     slug: 'kidtropolis',
     client: 'Children’s Museum of Houston',
     title: 'Kidtropolis: a kid-sized city with a working bank',
@@ -336,6 +355,24 @@ window.TF_PROJECTS = [
     ]
   },
   {
+    slug: 'nhl-game',
+    client: 'National Hockey League',
+    title: 'Online hockey contest game',
+    category: 'media',
+    years: 'Late 1990s',
+    role: 'Design & programming',
+    summary: 'A hockey game that fans played online as part of an NHL contest in the late 1990s.',
+    body: [
+      'In the late 1990s, when playing a game on a website was still a novelty, we designed and programmed an online hockey game for the NHL. Fans played it as part of a contest.'
+    ],
+    highlights: [
+      'A hockey game played online',
+      'Made for an NHL fan contest'
+    ],
+    tags: ['Online game', 'Contest', 'Sports'],
+    images: [['img/work/nhl-game.webp', 'An online hockey game (illustration)']]
+  },
+  {
     slug: 'abc-press',
     client: 'ABC Television Network',
     title: 'CD-ROM press kits for network TV',
@@ -506,6 +543,26 @@ window.TF_PROJECTS = [
       ['img/work/ift-menu.webp', 'Session menu'],
       ['img/work/ift-main.webp', 'Main screen']
     ]
+  },
+  {
+    slug: 'client-sites',
+    client: 'Various clients',
+    title: 'Websites for businesses and artists',
+    category: 'sites',
+    years: '',
+    role: 'Design & programming',
+    summary: 'Sites for a day spa, a dermatology office, an historic inn, a baseball center, an investment firm, a recruiting firm and several fine artists.',
+    body: [
+      'A spa, a doctor’s office and a painter each need something different from a website. Over the years we have designed and built sites for all kinds of clients, each one shaped around what that client does and who they want to reach.'
+    ],
+    highlights: [
+      'Health and wellness: a day spa and a dermatology office',
+      'Places to visit: an historic inn and a baseball center',
+      'Professional services: an investment firm and a recruiting firm',
+      'The arts: several fine artists'
+    ],
+    tags: ['Web development', 'Small business', 'Artists'],
+    images: [['img/work/client-sites.webp', 'A site for every kind of client (illustration)']]
   },
   {
     slug: 'small-business',
