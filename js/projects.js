@@ -63,6 +63,32 @@ window.TF_PROJECTS = [
     ]
   },
   {
+    slug: 'logical-machines',
+    client: 'Logical Machines',
+    title: 'Cost Estimator: build your own weigh-and-fill machine',
+    category: 'web',
+    years: '',
+    role: 'Interactive application design & development',
+    summary: 'A six-step configurator where buyers pick a model, hopper, funnel, spouts and accessories, and watch a picture of their machine change with each choice.',
+    body: [
+      'Logical Machines builds weigh-and-fill systems for small businesses, and every packaging application is different. The Cost Estimator lets buyers put together the right machine themselves as the first step toward a confirmed quote.',
+      'Each step explains the options in plain language, and the machine pictured alongside updates to match. A spout calculator works out the right size from the customer’s own bag, bottle or jar, and the finished configuration goes to the Logical Machines team to follow up.'
+    ],
+    highlights: [
+      'Live picture of the customized machine, with front and side views',
+      'Spout calculator for flat bags, four-sided bags, bottles and jars',
+      'Options matched to each machine model',
+      'Cost estimate summary with shipping details and quote request'
+    ],
+    tags: ['Product configurator', 'Calculator', 'Lead generation'],
+    images: [
+      ['img/work/logical-hopper.webp', 'Choosing a weigh hopper'],
+      ['img/work/logical-spout.webp', 'Spout calculator result, side view'],
+      ['img/work/logical-accessories.webp', 'Optional accessories'],
+      ['img/work/logical-page.webp', 'The estimator on the Logical Machines site']
+    ]
+  },
+  {
     slug: 'kidtropolis',
     client: 'Children’s Museum of Houston',
     title: 'Kidtropolis: a kid-sized city with a working bank',
