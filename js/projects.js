@@ -41,20 +41,22 @@ window.TF_PROJECTS = [
     title: 'Website, CMS, help portal & product UI for a health-tech company',
     category: 'sites',
     years: '',
-    role: 'Information architecture, WordPress development, support portal, UI design, IT administration',
+    role: 'Information architecture, WordPress development, support portal, UI design, tablet kiosk management, IT administration',
     caseStudy: 'work/ecaring.html',
-    summary: 'A complete digital presence for a home-healthcare platform — from sitemap to WordPress build, help center, internal wiki and the CareTracker touchscreen interface.',
+    summary: 'A complete digital presence for a home-healthcare platform — from sitemap to WordPress build, help center, internal wiki and the CareTracker touchscreen interface, plus remote management of about 1,000 locked-down tablets in patients’ homes.',
     body: [
       'eCaring gives home-care teams real-time insight into patients’ daily lives. They needed a web presence that could speak to health systems and payers, plus the tools to support the caregivers and clinicians using the product.',
-      'We planned the information architecture, built the marketing site on a custom WordPress setup their team can edit, launched a self-serve help portal and wiki, designed interface graphics for the CareTracker app, and managed their Google Workspace.'
+      'We planned the information architecture, built the marketing site on a custom WordPress setup their team can edit, launched a self-serve help portal and wiki, designed interface graphics for the CareTracker app, and managed their Google Workspace.',
+      'We also set up the system for managing eCaring’s tablets: about 1,000 of them, in patients’ homes. Each one was locked down as a kiosk and managed remotely with Samsung Knox.'
     ],
     highlights: [
       'Sitemap and content architecture for marketing and product audiences',
       'Editable WordPress site with custom page templates',
       '“Get started in 6 simple steps” help portal with manuals, FAQs and video',
-      'Touch-friendly CareTracker icon system for caregivers'
+      'Touch-friendly CareTracker icon system for caregivers',
+      'About 1,000 locked-down tablet kiosks in patients’ homes, managed remotely with Samsung Knox'
     ],
-    tags: ['WordPress', 'IA & UX', 'Help center', 'UI design'],
+    tags: ['WordPress', 'IA & UX', 'Help center', 'UI design', 'Kiosk management'],
     images: [
       ['img/work/ecaring-caretracker.webp', 'CareTracker touchscreen UI'],
       ['img/work/ecaring-site.webp', 'Marketing website — full page'],
