@@ -970,6 +970,7 @@ strong { font-weight: 600; }
 .case-block + .case-block { margin-top: clamp(4rem, 9vw, 7rem); }
 .case-block h3 { font-size: clamp(1.5rem, 2.8vw, 2rem); }
 .case-block p { color: var(--muted); }
+.case-block p + h3 { margin-top: 2.5rem; }
 .case-block-media { display: grid; gap: 1rem; }
 .case-block-media.two { grid-template-columns: 1fr 1fr; align-items: start; }
 .shot {
