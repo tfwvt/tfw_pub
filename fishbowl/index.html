@@ -515,9 +515,15 @@
             left: 0;
             width: 96px;
             height: 64px;
-            /* Swims in from off the right edge (swim4-enter), then loops back and forth inside the bowl (swim4),
-               starting just as the entry ends, where the entry leaves it */
-            animation: swim4-enter 5.7s linear, swim4 28s linear 5.7s infinite;
+            /* Swims in from off the edge (swim4-enter), then loops back and forth inside the bowl (swim4), taking
+               it up just as the entry ends, where the entry leaves it. setTriggerfish picks a new side, height, wait
+               and join point each time it's added (see enterTriggerfish); these are the fallbacks. swim4-enter
+               comes last so it wins while it plays, and fills backwards so the fish waits off the edge. */
+            --enter-x: 520px;
+            --join-x: 354px;
+            --join-y: 0px;
+            --face: 0deg;
+            animation: swim4 28s linear 5.7s infinite, swim4-enter 5.7s linear backwards;
         }
 
         .trigger3d,
@@ -570,10 +576,11 @@
             100% { transform: perspective(700px) translate(354px, 0) rotateY(360deg) scale3d(0.625, 0.625, 0.625); }
         }
 
-        /* From just off the right edge to where swim4 starts, at the same speed as its legs across (29px/s) */
+        /* From off the left or right edge, straight across to the point where it joins swim4, facing the way that
+           leg of swim4 goes (--face), at the same speed as its legs across (29px/s) */
         @keyframes swim4-enter {
-            from { transform: perspective(700px) translate(520px, 0) rotateY(0deg) scale3d(0.625, 0.625, 0.625); }
-            to { transform: perspective(700px) translate(354px, 0) rotateY(0deg) scale3d(0.625, 0.625, 0.625); }
+            from { transform: perspective(700px) translate(var(--enter-x), var(--join-y)) rotateY(var(--face)) scale3d(0.625, 0.625, 0.625); }
+            to { transform: perspective(700px) translate(var(--join-x), var(--join-y)) rotateY(var(--face)) scale3d(0.625, 0.625, 0.625); }
         }
 
         @keyframes tf-rock {
@@ -1270,9 +1277,32 @@
         setFish(show.fish);
         fishToggle.addEventListener('click', () => setFish(!show.fish));
 
+        // Send the triggerfish in from off the edge, somewhere different each time: it waits off the left or the
+        // right edge for a moment, swims straight in at a random height, and joins its loop (swim4) at a random
+        // point on the leg heading the same way. The legs, as in the swim4 keyframes: right to left from x 354 to
+        // 62 (y 0 to -14) over 0-36% of the loop, then left to right from 44 to 336 (y 4 to 12) over 50-86%.
+        function enterTriggerfish(swim) {
+            const loop = 28, speed = 29; // s per swim4 loop, px/s along a leg
+            const along = 0.05 + Math.random() * 0.85; // how far along the leg it joins
+            const fromRight = Math.random() < 0.5;
+            const [x0, x1, y0, y1, start] = fromRight ? [354, 62, 0, -14, 0] : [44, 336, 4, 12, 0.5];
+            const joinX = x0 + (x1 - x0) * along;
+            const enterX = fromRight ? 520 : -100; // just past the glass, so it starts out of sight
+            const wait = 1.5 + Math.random() * 3.5;
+            const enter = Math.abs(joinX - enterX) / speed;
+            const progress = start + 0.36 * along;
+            swim.style.top = `${34 + Math.random() * 30}%`;
+            swim.style.setProperty('--enter-x', `${enterX}px`);
+            swim.style.setProperty('--join-x', `${joinX}px`);
+            swim.style.setProperty('--join-y', `${y0 + (y1 - y0) * along}px`);
+            swim.style.setProperty('--face', fromRight ? '0deg' : '180deg');
+            swim.style.animation = `swim4 ${loop}s linear ${wait + enter - progress * loop}s infinite, `
+                + `swim4-enter ${enter}s linear ${wait}s backwards`;
+        }
+
         // Turn the 3D triggerfish on or off; a click on the temp readout does this. Off, it's taken out of the page
         // and out of the steering, so it takes no CPU. Back on, it's built afresh and swims in from off the edge
-        // like the other fish (swim4-enter), then carries on back and forth inside the bowl.
+        // like the other fish (enterTriggerfish), then carries on back and forth inside the bowl.
         function setTriggerfish(on) {
             show.triggerfish = on;
             triggerfishToggle.setAttribute('aria-pressed', String(on));
@@ -1281,6 +1311,7 @@
                 const fish = triggerfishTemplate.content.cloneNode(true);
                 const swim = fish.querySelector('.fish-swim');
                 buildTriggerfish(swim.querySelector('.tf-model'));
+                enterTriggerfish(swim);
                 triggerfishTemplate.before(fish);
                 addFishState(swim.querySelector('.fish'));
             } else if (!on && added) {
@@ -1517,10 +1548,13 @@
         const triggerfishTurns = [{ start: 0.36, half: 0.43 }, { start: 0.86, half: 0.93 }];
         const turnRetryAfter = 800; // ms it waits facing the glass before trying the turn again
         function guardTriggerfishTurn(state, now) {
-            const swim = state.swim.getAnimations().find((a) => a.animationName === 'swim4');
+            const anims = state.swim.getAnimations();
+            const swim = anims.find((a) => a.animationName === 'swim4');
             if (!swim || !state.pos) return;
+            // Still waiting or swimming in (swim4-enter): swim4 may already be running underneath it
+            if (anims.some((a) => a.animationName === 'swim4-enter' && a.effect.getComputedTiming().progress !== null)) return;
             const { progress, currentIteration } = swim.effect.getComputedTiming();
-            if (progress === null) return; // still swimming in (swim4-enter)
+            if (progress === null) return;
             const turn = state.turn ??= { mode: 'swim', last: progress, touched: null };
             const timeAt = (p) => swim.effect.getTiming().delay + (currentIteration + p) * swim.effect.getTiming().duration;
 
