@@ -16,14 +16,14 @@ window.TF_PROJECTS = [
     body: [
       '270toWin is one of the web\u2019s go-to places to build your own electoral map. We help keep that experience fast, accurate and engaging — from the classic click-to-color map to a new generation of data-driven features.',
       'For the 2026 midterm cycle we built prediction-market content in partnership with Kalshi: candidate treemaps that resize with live trading prices, side-by-side odds comparisons, and market probabilities layered directly onto the Senate, House and Governor maps.',
-      "Behind the maps we handle much of the site’s day-to-day engineering: election simulations, third-party API integrations, live results processing and displays, live charting, embeds, SQL database management and the automated systems that keep it running. On election night it served 65 million page views, with real-time error analysis and fast fixes. We also look after the site’s CMS, SEO and ads management."
+      "Behind the maps we handle much of the site’s day-to-day engineering: election simulations, third-party API integrations, live results processing and displays, live charting, embeds, SQL database management and the automated systems that keep it running. On election night in November 2024 it served 65 million page views, with real-time error analysis and fast fixes. We also look after the site’s CMS, SEO and ads management."
     ],
     highlights: [
       'Live Kalshi treemaps — three on one page, each updating independently',
       'Senate, House & Governor maps with consensus and market overlays',
       'State-by-state polling averages with sortable pie-chart grids',
       'Odds-spread dumbbell chart comparing markets with forecaster ratings',
-      'Live results on a system that served 65 million page views on election night',
+      'Live results on a system that served 65 million page views on election night in November 2024',
       "Election simulator and visualizer"
     ],
     tags: ['Data viz', 'Interactive maps', 'API integration', 'Responsive'],
@@ -48,7 +48,7 @@ window.TF_PROJECTS = [
     caseStudy: 'work/ecaring.html',
     summary: 'A complete digital presence for a home-healthcare platform — from sitemap to WordPress build, help center, internal wiki and the CareTracker touchscreen interface, plus remote management of about 1,000 locked-down tablets in patients’ homes.',
     body: [
-      "From 2011 to 2020 we served as eCaring’s CTO, leading application and platform development. We designed internal APIs and managed integrations with electronic health record systems using HL7.",
+      "From 2011 to 2020 we served as eCaring’s CTO, leading application and platform development. We designed internal APIs and managed integrations with electronic health record systems using HL7. We also directed eCaring’s iOS and Android apps, dashboards, data visualization and marketing tools, and its subscription and merchant-account systems.",
       'eCaring gives home-care teams real-time insight into patients’ daily lives. They needed a web presence that could speak to health systems and payers, plus the tools to support the caregivers and clinicians using the product.',
       'We planned the information architecture, built the marketing site on a custom WordPress setup their team can edit, launched a self-serve help portal and wiki, designed interface graphics for the CareTracker app, and managed their Google Workspace.',
       'We also set up the system for managing eCaring’s tablets: about 1,000 of them, in patients’ homes. Each one was locked down as a kiosk and managed remotely with Samsung Knox.',
@@ -61,7 +61,8 @@ window.TF_PROJECTS = [
       'Touch-friendly CareTracker icon system for caregivers',
       'About 1,000 locked-down tablet kiosks in patients’ homes, managed remotely with Samsung Knox',
       "Compliant hosting, vendor contracts and offshore development teams",
-      "Secure messaging on the tablets, connected through a Verizon M2M account"
+      "Secure messaging on the tablets, connected through a Verizon M2M account",
+      "iOS and Android apps, dashboards, and subscription and merchant-account systems"
     ],
     tags: ['WordPress', 'IA & UX', 'Help center', 'UI design', 'Kiosk management'],
     images: [
@@ -427,12 +428,11 @@ window.TF_PROJECTS = [
     "summary": "Games that visitors played right on the website, plus an interactive nutrition visualizer, for Mezzina Brown Interactive.",
     "body": [
       "Mezzina Brown Interactive wanted web content that people would stop and play with.",
-      "We designed and programmed games that ran right in the browser: the basketball game BackCourt, the table-hockey game Goal 2 Goal, the cockpit arcade game EarthBomber, the shoot-’em-up Alien Splatter Fest, a Chronicles of Narnia game, and two music mixers for playing with beats and sounds.",
+      "We designed and programmed games that ran right in the browser: the basketball game BackCourt, the cockpit arcade game EarthBomber, the shoot-’em-up Alien Splatter Fest, a Chronicles of Narnia game, and two music mixers for playing with beats and sounds.",
       "We also built a nutrition visualizer that turned food facts into something visitors could explore."
     ],
     "highlights": [
       "BackCourt, a timed basketball shooting game",
-      "Goal 2 Goal, a two-player table-hockey game",
       "EarthBomber and Alien Splatter Fest arcade games",
       "A Chronicles of Narnia game",
       "The DJ Mixer and Deep Forest Mixer",
@@ -445,7 +445,6 @@ window.TF_PROJECTS = [
     ],
     "images": [
       ["img/work/mbi-hoops.webp", "BackCourt basketball game"],
-      ["img/work/mbi-goal-2-goal.webp", "Goal 2 Goal table-hockey game"],
       ["img/work/mbi-earth-bomber.webp", "EarthBomber arcade game"]
     ]
   },
@@ -480,7 +479,7 @@ window.TF_PROJECTS = [
     "client": "Securities Training Corporation · Brain8",
     "title": "Computer-based certification training for securities professionals",
     "category": "web",
-    "years": "",
+    "years": "2001",
     "role": "Design & programming",
     "credit": "Produced through Brain8",
     "summary": "Training and testing software that prepared financial professionals for their securities certification exams, made for Securities Training Corporation through Brain8.",
@@ -525,18 +524,19 @@ window.TF_PROJECTS = [
   },
   {
     slug: 'smithsonian-150',
-    client: 'Smithsonian Institution',
+    client: 'Smithsonian Institution · Macmillan Digital',
     title: 'Smithsonian 150th anniversary interactive guide',
     category: 'media',
     years: "",
     role: 'Design & programming',
     summary: "An interactive guide to the treasures of America’s Smithsonian, with over four million copies distributed with Mac computers.",
     body: [
-      "For its 150th anniversary, the Smithsonian sent some of its best-known treasures around the country in a traveling exhibition, America’s Smithsonian. The official multimedia guide, “150 Years of America’s Smithsonian: Discovering, Imagining, Remembering”, turned the exhibition into an interactive experience.",
-      "People could explore the objects from the tour on a Mac or PC, with photography, animation, audio and video. Working with Runtime, Inc., we designed and programmed it and a second title, Smithsonian’s America, one of them award-winning. Over four million copies were distributed with Mac computers."
+      "For its 150th anniversary, the Smithsonian sent some of its best-known treasures on a two-year, 12-city traveling exhibition, America’s Smithsonian. The official multimedia guide, “150 Years of America’s Smithsonian: Discovering, Imagining, Remembering”, published by Macmillan Digital, was its interactive companion.",
+      "People could explore the objects from the tour on a Mac or PC, with photography, animation, audio and video. Working with Runtime, Inc., we designed and programmed it and a second title, Smithsonian’s America. Over four million copies were distributed with Mac computers."
     ],
     highlights: [
-      "Photos of all 336 objects on the anniversary tour",
+      "Photos of all 336 objects on the 12-city anniversary tour",
+      "Published by Macmillan Digital as the exhibition’s official companion",
       "Animation, audio and video alongside the photography",
       "Ran on both Mac and PC",
       "Two interactive titles: 150 Years of America’s Smithsonian and Smithsonian’s America",
