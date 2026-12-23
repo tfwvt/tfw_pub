@@ -24,7 +24,8 @@ window.TF_PROJECTS = [
       'State-by-state polling averages with sortable pie-chart grids',
       'Odds-spread dumbbell chart comparing markets with forecaster ratings',
       'Live results on a system that served 65 million page views on election night in November 2024',
-      "Election simulator and visualizer"
+      "Election simulator and visualizer",
+      "Editable maps you can save and share, and a zoomable map of every congressional district"
     ],
     tags: ['Data viz', 'Interactive maps', 'API integration', 'Responsive'],
     images: [
@@ -157,7 +158,7 @@ window.TF_PROJECTS = [
     summary: "Publishing automation for one of the web’s best-known wedding sites and its partner channels, plus contests, email and reporting tools.",
     body: [
       "The Knot grew into one of the web’s best-known places to plan a wedding. A site like that runs on a steady supply of new articles and ideas, published on its own site and through partner channels.",
-      "We designed and programmed the publishing automation that got that content onto TheKnot.com and its partner channels. We also set up online contests, email and reporting tools, and the company’s network, and handled further networking and database work over the years."
+      "We designed and programmed the publishing automation that got that content onto TheKnot.com and its partner channels, including AOL. We also set up online contests, email and reporting tools, and the company’s network, and handled further networking and database work over the years, including automated imports of reporting data into formatted spreadsheets."
     ],
     highlights: [
       "Publishing automation for the website and partner channels",
@@ -209,7 +210,8 @@ window.TF_PROJECTS = [
       'Software running across 42 computers ties it all together and gives each child a final read-out of their activity and fitness.'
     ],
     highlights: [
-      'Check-in kiosks linking each visitor to a personal card',
+      'Check-in kiosks linking each visitor to a personal card, with card scanners and a networked registration database',
+      'Heart-rate readers and grip-strength devices at the Power Tracker kiosks',
       'Heart-rate and fitness tracking at stations across three floors',
       'End-of-visit summary of every activity'
     ],
@@ -310,7 +312,8 @@ window.TF_PROJECTS = [
       'Four kiosks let visitors browse the Hall of Fame’s whoopin’ and hollerin’ inductees by name, occupation, home state and year inducted.',
       'Each touchscreen runs from a networked computer that reads from a custom-built database, designed so museum curators can monitor and update content themselves.'
     ],
-    highlights: ['Networked touchscreen kiosks', 'Custom content database for curators', 'Themed UI matching the museum’s brand'],
+    highlights: ['Networked touchscreen kiosks', 'Custom content database for curators',
+      'Streaming media in the kiosk interface', 'Themed UI matching the museum’s brand'],
     tags: ['Kiosks', 'Database', 'UI design'],
     credit: 'Produced by Moey, Inc. Images courtesy of Moey, Inc.',
     images: [
@@ -338,18 +341,19 @@ window.TF_PROJECTS = [
   {
     "slug": "lincoln-kiosk",
     "client": "New-York Historical Society",
-    "title": "An interactive kiosk for “Lincoln and New York”",
+    "title": "A kiosk game for “Lincoln and New York”",
     "category": "exhibits",
     "years": "2009",
-    "role": "Kiosk software",
+    "role": "Kiosk game programming",
     "credit": "Produced by Moey, Inc.",
-    "summary": "An interactive museum kiosk for the New-York Historical Society’s exhibition on Abraham Lincoln and the city.",
+    "summary": "A video-based kiosk game for the New-York Historical Society that shows how economic investment decisions were made during the Civil War.",
     "body": [
       "The New-York Historical Society’s exhibition “Lincoln and New York” explored Abraham Lincoln’s relationship with the city.",
-      "Moey, Inc. produced an interactive kiosk for the exhibition, and we built the kiosk software that visitors used to explore its story."
+      "For the exhibition, Moey, Inc. produced an interactive kiosk, and we programmed the video-based game that ran on it. Players weigh the economic investment decisions people faced during the Civil War, then see what happened."
     ],
     "highlights": [
-      "Touchscreen kiosk for a museum exhibition",
+      "Video-based kiosk game for a museum exhibition",
+      "Civil War economic investment decisions",
       "Produced by Moey, Inc."
     ],
     "tags": [
@@ -358,7 +362,7 @@ window.TF_PROJECTS = [
       "History"
     ],
     "images": [
-      ["img/work/lincoln-kiosk.webp", "A museum kiosk for “Lincoln and New York” (illustration)"]
+      ["img/work/lincoln-kiosk.webp", "A kiosk game for “Lincoln and New York” (illustration)"]
     ]
   },
   {
@@ -372,9 +376,9 @@ window.TF_PROJECTS = [
     body: [
       'Working with exhibit builders Advanced Animations, we developed the software behind a series of health and nutrition interactives: Face Your Future, Decisions Diner, Grab-a-Bite and Supersize.',
       'Each title is built for short, walk-up sessions on a busy exhibit floor.',
-      "Decisions Diner used RFID, so visitors could make their choices with tagged objects."
+      "Face Your Future took a webcam photo and showed visitors what they might look like when much older. In Grab-a-Bite, a webcam tracked visitors as they sorted foods on screen before they hit the floor. In Decisions Diner, visitors built meals from food props in a kitchen setting, then scanned them with RFID to see their finished meals on screen."
     ],
-    highlights: ['Four exhibit titles for traveling health exhibitions', 'Walk-up gameplay tuned for museum floors', "RFID-based choices in Decisions Diner"],
+    highlights: ['Four exhibit titles for traveling health exhibitions', 'Walk-up gameplay tuned for museum floors', "Webcam aging and webcam motion games", "RFID-scanned food props in Decisions Diner"],
     tags: ['Exhibit games', 'Health education'],
     images: [['img/work/face-your-future.webp', 'Face Your Future exhibit']]
   },
@@ -582,7 +586,7 @@ window.TF_PROJECTS = [
     credit: 'Produced through Marshad Technology Group',
     summary: 'The installation and setup tools that let Elmo, and Pooh in Pooh Knows Your Name, say a child’s own name when talking to them.',
     body: [
-      'Fisher-Price, a Mattel company, released Elmo Knows Your Name in 2005 in partnership with Sesame Workshop, followed by Pooh Knows Your Name. Both are plush dolls that talk to a child by name. Working through Marshad Technology Group, we made the installation and setup tools that get the name from a family’s computer into the doll.',
+      'Fisher-Price, a Mattel company, released Elmo Knows Your Name in 2005 in partnership with Sesame Workshop, followed by Pooh Knows Your Name, and we made a third setup CD-ROM for a Dora doll. They are plush dolls that talk to a child by name. Working through Marshad Technology Group, we made the installation and setup tools that get the name from a family’s computer into the doll.',
       'Parents installed the program on the family computer, picked from a list of more than 15,000 names, and added details like a birthday or favorite color. Then they connected the doll with a USB cable and downloaded the settings, and could come back to change them at any time.'
     ],
     highlights: [
@@ -590,7 +594,7 @@ window.TF_PROJECTS = [
       'More than 15,000 names to choose from',
       'Step-by-step personalization, from favorite color to songs, stories, games and a daily planner',
       'Settings downloaded to the doll over USB',
-      'Made for both the Elmo and Pooh dolls',
+      'Setup CD-ROMs for the Elmo, Pooh and Dora dolls',
       'Elmo Knows Your Name released in 2005 with Sesame Workshop'
     ],
     tags: ['Desktop software', 'Connected toy', 'Personalization'],
@@ -606,7 +610,7 @@ window.TF_PROJECTS = [
     summary: 'An online video network with show pages, episode players and editorial features for a slate of original series.',
     body: [
       'PhoebeTV needed a home for its original web series. We built a video-first site with a featured carousel, most-popular and new-episode rails, show pages with cast and episode lists, and an embedded player for every episode.',
-      "We converted PhoebeTV’s website to a content management system, so its team could publish new shows and episodes themselves."
+      "We converted PhoebeTV’s website to a WordPress-based content management system, with templates its team could use to publish new shows and episodes themselves."
     ],
     highlights: ['Show and episode templates', 'Video player integration', 'Editorial homepage rails', "Conversion to a CMS-based site"],
     tags: ['Video', 'Web design', 'CMS'],
@@ -669,7 +673,8 @@ window.TF_PROJECTS = [
       'Choosing a phone from a list of hundreds is painful. MyPhoneFinder showed every available handset at once, then narrowed the wall in real time as shoppers set their zip code, plan type and must-have features — with details and pricing a click away.',
       "We built MyRatePlan’s cell phone and plan comparison tools, and a similar phone finder also ran on Queak.com."
     ],
-    highlights: ['Real-time faceted filtering', 'Zip-code-aware availability', 'Visual “wall of phones” results', "Phone and plan comparison tools"],
+    highlights: ['Real-time faceted filtering', 'Zip-code-aware availability', 'Visual “wall of phones” results',
+      'Family plan and compare modes', "Phone and plan comparison tools"],
     tags: ['Interactive app', 'Filtering', 'E-commerce'],
     images: [
       ['img/work/myrateplan-finder.webp', 'Phone finder'],
