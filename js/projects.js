@@ -31,6 +31,8 @@ window.TF_PROJECTS = [
     images: [
       ['img/work/270-treemap-overview.webp', '2028 presidential prediction markets — live treemaps'],
       ['img/work/270-senate-map.webp', '2026 Senate interactive map with Kalshi control odds'],
+      ['img/work/270-house-map.webp', '2026 House interactive map with every congressional district'],
+      ['img/work/270-governor-map.webp', '2026 Governor elections map'],
       ['img/work/270-president-markets.webp', 'Nominee markets for both parties'],
       ['img/work/270-polls.webp', 'Polling averages by state'],
       ['img/work/270-dumbbell.webp', 'Odds spread: Kalshi vs. forecaster ratings by district'],
