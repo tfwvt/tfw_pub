@@ -48,11 +48,11 @@ window.TF_PROJECTS = [
     caseStudy: 'work/ecaring.html',
     summary: 'A complete digital presence for a home-healthcare platform — from sitemap to WordPress build, help center, internal wiki and the CareTracker touchscreen interface, plus remote management of about 1,000 locked-down tablets in patients’ homes.',
     body: [
-      "As eCaring’s CTO from 2011 to 2020, Stuart Hunt led application and platform development. He designed internal APIs and managed integrations with electronic health record systems using HL7.",
+      "From 2011 to 2020 we served as eCaring’s CTO, leading application and platform development. We designed internal APIs and managed integrations with electronic health record systems using HL7.",
       'eCaring gives home-care teams real-time insight into patients’ daily lives. They needed a web presence that could speak to health systems and payers, plus the tools to support the caregivers and clinicians using the product.',
       'We planned the information architecture, built the marketing site on a custom WordPress setup their team can edit, launched a self-serve help portal and wiki, designed interface graphics for the CareTracker app, and managed their Google Workspace.',
       'We also set up the system for managing eCaring’s tablets: about 1,000 of them, in patients’ homes. Each one was locked down as a kiosk and managed remotely with Samsung Knox.',
-      "Our work with eCaring began in 2003, before the CTO role, with the company’s first website, its back end, a sales module and an activity logger. As CTO, Stuart also oversaw compliant hosting, vendor contracts and offshore development teams."
+      "Our work with eCaring began in 2003, before the CTO role, with the company’s first website, its back end, a sales module and an activity logger. As CTO, we also oversaw compliant hosting, vendor contracts and offshore development teams."
     ],
     highlights: [
       'Sitemap and content architecture for marketing and product audiences',
@@ -552,11 +552,11 @@ window.TF_PROJECTS = [
     "category": "media",
     "years": "",
     "role": "Programming",
-    "credit": "Stuart Hunt, through NYU",
-    "summary": "A fantasy adventure game from HarperCollins Interactive, with programming by Stuart through NYU.",
+    "credit": "Produced through NYU",
+    "summary": "A fantasy adventure game from HarperCollins Interactive, programmed through NYU.",
     "body": [
       "Chaos was a fantasy adventure game published by HarperCollins Interactive.",
-      "Working through NYU, Stuart did programming for the game."
+      "Working through NYU, we programmed the game."
     ],
     "highlights": [
       "Fantasy adventure game",
@@ -715,11 +715,14 @@ window.TF_PROJECTS = [
     client: 'Various clients',
     title: 'Websites for businesses and artists',
     category: 'sites',
-    years: "2002 – 2010s",
+    years: "2002 – 2026",
     role: 'Design & programming',
-    summary: 'Sites for a day spa, a dermatology office, an historic inn, a baseball center, an investment firm, a recruiting firm and several fine artists.',
+    summary: 'Sites for a family medical practice, a writer and filmmaker, an abstract artist, a day spa, a dermatology office, an historic inn and more.',
     "images": [
       ["img/work/client-sites.webp", "A site for every kind of client (illustration)"],
+      ["img/work/richmond-family-medicine.webp", "Richmond Family Medicine"],
+      ["img/work/thezog-home.webp", "Robert M. Herzog (thezog.com)"],
+      ["img/work/wayneherpich-home.webp", "Wayne Herpich (wayneherpich.com)"],
       ["img/work/archive/mezspa.jpg", "The Mezzanine Spa"],
       ["img/work/archive/sohoderm.jpg", "SoHo Skin & Laser Dermatology"],
       ["img/work/archive/inn.jpg", "The Inn at Longshore"],
@@ -727,33 +730,33 @@ window.TF_PROJECTS = [
     ],
     body: [
       "A spa, a doctor’s office and a painter each need something different from a website. Over the years we have designed and built sites for all kinds of clients, each one shaped around what that client does and who they want to reach.",
-      "In the early 2000s these included the Mezzanine Spa in SoHo, with an email newsletter and podcast; SoHo Skin & Laser Dermatology, with a guide to treatments and a detailed map; the Inn at Longshore, an historic estate on the Connecticut shore; and Greenwich Prime Trading Group, with a custom logo. Later clients included The Baseball Center NYC, the recruiter Janou Pakter and Walker Norris Capital Partners."
+      "In the early 2000s these included the Mezzanine Spa in SoHo, with an email newsletter and podcast; SoHo Skin & Laser Dermatology, with a guide to treatments and a detailed map; the Inn at Longshore, an historic estate on the Connecticut shore; and Greenwich Prime Trading Group, with a custom logo. Later clients included The Baseball Center NYC, the recruiter Janou Pakter and Walker Norris Capital Partners.",
+      "More recently we built a responsive site for Richmond Family Medicine, a Vermont primary-care practice, with patient-portal access; thezog.com for the novelist, screenwriter and filmmaker Robert M. Herzog; and a redesigned gallery site for the abstract artist Wayne Herpich."
     ],
     highlights: [
-      "Health and wellness: the Mezzanine Spa, SoHo Skin & Laser Dermatology and Orentreich Medical Group",
+      "Health and wellness: Richmond Family Medicine, the Mezzanine Spa, SoHo Skin & Laser Dermatology and Orentreich Medical Group",
       "Places to visit: the Inn at Longshore and The Baseball Center NYC",
       "Professional services: Greenwich Prime Trading Group, Walker Norris Capital Partners and the recruiter Janou Pakter",
-      "The arts: sites for several fine artists"
+      "Writers and artists: Robert M. Herzog, Wayne Herpich and several fine artists"
     ],
     tags: ['Web development', 'Small business', 'Artists'],
   },
   {
     slug: 'small-business',
-    client: '911 Consulting · Richmond Family Medicine',
-    title: 'Responsive sites for local organizations',
+    client: '911 Consulting',
+    title: 'A responsive site for an emergency-management consultancy',
     category: 'sites',
     years: "2022 – 2026",
     role: 'Web design & development',
-    summary: 'Clean, mobile-first websites that load fast, read clearly and are easy for small teams to keep current.',
+    summary: 'A clean, mobile-first website that loads fast, reads clearly and is easy for a small team to keep current.',
     body: [
-      'Not every project is a data platform. For 911 Consulting — an emergency-management consultancy — and Richmond Family Medicine, a Vermont primary-care practice, we built responsive sites with clear service information, patient-portal access and layouts that work on any device.',
+      'Not every project is a data platform. For 911 Consulting, an emergency-management consultancy, we built a responsive site with clear service information and a layout that works on any device.',
       "For 911 Consulting we also handle CMS management, SEO and ads management."
     ],
-    highlights: ['Mobile-first responsive layouts', 'Patient portal link-up', 'Clear, scannable service information', "CMS, SEO and ads management for 911 Consulting"],
+    highlights: ['Mobile-first responsive layout', 'Clear, scannable service information', "CMS, SEO and ads management for 911 Consulting"],
     tags: ['Responsive', 'Small business'],
     images: [
-      ['img/work/nine11-consulting.webp', '911 Consulting'],
-      ['img/work/richmond-family-medicine.webp', 'Richmond Family Medicine']
+      ['img/work/nine11-consulting.webp', '911 Consulting']
     ]
   },
 
@@ -767,7 +770,7 @@ window.TF_PROJECTS = [
     "summary": "Template-driven pages that gave consumers, industry readers and clinicians each a column of health news, plus an animated promotional module.",
     "body": [
       "Reuters Health ran a large database of medical news articles. Its homepage gave consumers, industry readers and clinicians each a dedicated column of health news.",
-      "Stuart designed the homepage and news page templates. They updated automatically from the article database and grew or shrank to fit however much news there was. Triggerfish also produced an interactive animated module that showed health professionals what a subscription offered."
+      "We designed the homepage and news page templates. They updated automatically from the article database and grew or shrank to fit however much news there was. We also produced an interactive animated module that showed health professionals what a subscription offered."
     ],
     "tags": [
       "Publishing",
@@ -788,8 +791,7 @@ window.TF_PROJECTS = [
         "img/work/archive/reuters_promo.jpg",
         "Archived Reuters Health promotional graphic"
       ]
-    ],
-    "credit": "Stuart Hunt"
+    ]
   },
   {
     "slug": "nysc",
@@ -801,7 +803,7 @@ window.TF_PROJECTS = [
     "summary": "A QuickTime VR tour let visitors look around the club from the reception desk.",
     "body": [
       "A QuickTime VR tour let visitors look around the club from the reception desk.",
-      "Stuart also built a networked information kiosk and an online squash ladder where tournament players could follow the standings."
+      "We also built a networked information kiosk and an online squash ladder where tournament players could follow the standings."
     ],
     "tags": [
       "QuickTime VR",
@@ -818,8 +820,7 @@ window.TF_PROJECTS = [
         "img/work/archive/nysc.jpg",
         "Club reception desk in the virtual tour"
       ]
-    ],
-    "credit": "Stuart Hunt"
+    ]
   },
   {
     "slug": "accenture",
@@ -830,8 +831,8 @@ window.TF_PROJECTS = [
     "role": "Intranet, VR tour and web module development",
     "summary": "Intranet portal modules, a VR tour of an Accenture office, and a web module that explained the technology services of its RemoteDev division.",
     "body": [
-      "For Accenture, Stuart programmed portal modules for the company’s intranet and built a VR tour that let people walk through an Accenture office on screen.",
-      "Triggerfish also produced a web module for RemoteDev, an Accenture division, to help potential clients understand how its technology services could solve their problems."
+      "For Accenture, we programmed portal modules for the company’s intranet and built a VR tour that let people walk through an Accenture office on screen.",
+      "We also produced a web module for RemoteDev, an Accenture division, to help potential clients understand how its technology services could solve their problems."
     ],
     "tags": [
       "Intranet",
@@ -848,8 +849,7 @@ window.TF_PROJECTS = [
         "img/work/archive/accenture.jpg",
         "Archived RemoteDev technology development menu"
       ]
-    ],
-    "credit": "Stuart Hunt"
+    ]
   },
   {
     "slug": "ibm-history",
@@ -861,7 +861,7 @@ window.TF_PROJECTS = [
     "summary": "An interactive kiosk brought computing history into an on-site IBM exhibit.",
     "body": [
       "An interactive kiosk brought computing history into an on-site IBM exhibit.",
-      "Working through Savant, Stuart built the software visitors used to explore the exhibit at their own pace."
+      "Working through Savant, we built the software visitors used to explore the exhibit at their own pace."
     ],
     "tags": [
       "Museum software",
@@ -877,7 +877,7 @@ window.TF_PROJECTS = [
         "Illustration of a computing history kiosk"
       ]
     ],
-    "credit": "Stuart Hunt via Savant LLC"
+    "credit": "Produced through Savant LLC"
   },
   {
     "slug": "ipnetwork",
@@ -889,7 +889,7 @@ window.TF_PROJECTS = [
     "summary": "An online exchange for patents, copyrights and trademarks, from the first website that helped win investors to a pocket-sized interactive promo for trade shows.",
     "body": [
       "IPnetwork.com was an internet startup that brought patents, copyrights and trademarks together on one site, with auctions, registration and listings.",
-      "Triggerfish produced the company’s first website, which showed investors how the business worked and helped it raise funding. Stuart then helped launch the full site, with database development and automated news feeds.",
+      "We produced the company’s first website, which showed investors how the business worked and helped it raise funding, then helped launch the full site, with database development and automated news feeds.",
       "For trade shows, we also made an interactive promo the size of a business card. It explained the service, linked straight to the website and installed an IPnetwork screen saver."
     ],
     "tags": [
@@ -905,62 +905,6 @@ window.TF_PROJECTS = [
     "images": [
       ["img/work/archive/ipnetwork_site.jpg", "IP Network homepage with auction and registration links"],
       ["img/work/archive/ipnetwork_bcard.jpg", "Business-card interactive promo for IPnetwork.com"]
-    ],
-    "credit": "Stuart Hunt"
-  },
-  {
-    "slug": "thezog",
-    "client": "Robert M. Herzog",
-    "title": "A home for a writer’s books, films and essays",
-    "category": "sites",
-    "years": "2026",
-    "role": "Website design & development",
-    "summary": "A website for a novelist, screenwriter, essayist and filmmaker, bringing his books, films, stories and latest articles together in one place.",
-    "body": [
-      "Robert M. Herzog writes novels, screenplays, plays and essays, and makes films. His work was spread across publishers, magazines, film festivals and Substack.",
-      "We designed and built thezog.com to bring it together, with sections for his film work, published books, short fiction and essays, an about page and a way to subscribe."
-    ],
-    "highlights": [
-      "Film, books, writing and about sections on one page",
-      "Book pages with reviews and buying links",
-      "Latest articles from Persuasion, Substack and his own essays",
-      "Subscribe sign-up"
-    ],
-    "tags": [
-      "Author website",
-      "Web design",
-      "Responsive"
-    ],
-    "images": [
-      ["img/work/thezog-home.webp", "thezog.com homepage"],
-      ["img/work/thezog-books.webp", "Books section"]
-    ]
-  },
-  {
-    "slug": "wayneherpich",
-    "client": "Wayne Herpich",
-    "title": "An online gallery for an abstract artist",
-    "category": "sites",
-    "years": "2026",
-    "role": "Website redesign",
-    "summary": "A gallery site for a Connecticut abstract artist, organizing five decades of painting, drawing, photography and rope sculpture into series.",
-    "body": [
-      "Wayne Herpich is a Connecticut-based abstract artist with an MFA from Yale, and five decades of painting, drawing, photography and rope sculpture behind him.",
-      "In 2026 we redesigned wayneherpich.com as an online gallery. Works are grouped into series, each with its own count of pieces, so visitors can move from large marker and oil works to portraits and sculpture."
-    ],
-    "highlights": [
-      "Work organized into series",
-      "Clean, image-first layout",
-      "About and contact pages with social media links"
-    ],
-    "tags": [
-      "Artist website",
-      "Gallery",
-      "Web design"
-    ],
-    "images": [
-      ["img/work/wayneherpich-home.webp", "wayneherpich.com homepage"],
-      ["img/work/wayneherpich-work.webp", "Work, organized by series"]
     ]
   },
   {
@@ -970,9 +914,9 @@ window.TF_PROJECTS = [
     "category": "sites",
     "years": "2007",
     "role": "Website development",
-    "summary": "Stuart built a promotional website for the Vermont Center for Emerging Technologies.",
+    "summary": "A promotional website for the Vermont Center for Emerging Technologies.",
     "body": [
-      "Stuart built a promotional website for the Vermont Center for Emerging Technologies.",
+      "We built a promotional website for the Vermont Center for Emerging Technologies.",
       "The site introduced the center to people exploring Vermont’s technology community."
     ],
     "tags": [
@@ -987,8 +931,7 @@ window.TF_PROJECTS = [
         "img/work/archive/client_vcet_200.png",
         "Archived Vermont Center for Emerging Technologies website thumbnail"
       ]
-    ],
-    "credit": "Stuart Hunt"
+    ]
   },
   {
     "slug": "yorb",
@@ -1000,7 +943,7 @@ window.TF_PROJECTS = [
     "summary": "Viewers of NYU’s public-access TV show could influence on-screen animations by phone.",
     "body": [
       "Viewers of NYU’s public-access TV show could influence on-screen animations by phone.",
-      "Stuart worked on improvements to the show’s existing virtual world, including live chat that gave viewers another way to take part during the broadcast."
+      "We worked on improvements to the show’s existing virtual world, including live chat that gave viewers another way to take part during the broadcast."
     ],
     "tags": [
       "Interactive TV",
@@ -1015,8 +958,7 @@ window.TF_PROJECTS = [
         "img/work/archive/yorb.svg",
         "Illustration of a telephone connected to a television"
       ]
-    ],
-    "credit": "Stuart Hunt"
+    ]
   }
 
 ];
