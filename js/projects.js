@@ -157,13 +157,13 @@ window.TF_PROJECTS = [
     summary: "Publishing automation for one of the web’s best-known wedding sites and its partner channels, plus contests, email and reporting tools.",
     body: [
       "The Knot grew into one of the web’s best-known places to plan a wedding. A site like that runs on a steady supply of new articles and ideas, published on its own site and through partner channels.",
-      "We designed and programmed the publishing automation that got that content onto TheKnot.com and its partner channels. We also set up online contests, email and reporting tools, and the company’s network."
+      "We designed and programmed the publishing automation that got that content onto TheKnot.com and its partner channels. We also set up online contests, email and reporting tools, and the company’s network, and handled further networking and database work over the years."
     ],
     highlights: [
       "Publishing automation for the website and partner channels",
       "Online contests",
       "Email and reporting tools",
-      "Network setup"
+      "Network setup and database work"
     ],
     tags: ['Publishing system', 'Web application', 'Media'],
     images: [['img/work/theknot-publishing.webp', 'From editor to published page (illustration)']]
@@ -479,7 +479,7 @@ window.TF_PROJECTS = [
     "client": "Securities Training Corporation · Brain8",
     "title": "Computer-based certification training for securities professionals",
     "category": "web",
-    "years": "2001",
+    "years": "",
     "role": "Design & programming",
     "credit": "Produced through Brain8",
     "summary": "Training and testing software that prepared financial professionals for their securities certification exams, made for Securities Training Corporation through Brain8.",
@@ -582,7 +582,7 @@ window.TF_PROJECTS = [
     credit: 'Produced through Marshad Technology Group',
     summary: 'The installation and setup tools that let Elmo, and Pooh in Pooh Knows Your Name, say a child’s own name when talking to them.',
     body: [
-      'Elmo Knows Your Name and Pooh Knows Your Name are plush dolls that talk to a child by name. Working through Marshad Technology Group, we made the installation and setup tools that get the name from a family’s computer into the doll.',
+      'Fisher-Price, a Mattel company, released Elmo Knows Your Name in 2005 in partnership with Sesame Workshop, followed by Pooh Knows Your Name. Both are plush dolls that talk to a child by name. Working through Marshad Technology Group, we made the installation and setup tools that get the name from a family’s computer into the doll.',
       'Parents installed the program on the family computer, picked from a list of more than 15,000 names, and added details like a birthday or favorite color. Then they connected the doll with a USB cable and downloaded the settings, and could come back to change them at any time.'
     ],
     highlights: [
@@ -590,7 +590,8 @@ window.TF_PROJECTS = [
       'More than 15,000 names to choose from',
       'Step-by-step personalization, from favorite color to songs, stories, games and a daily planner',
       'Settings downloaded to the doll over USB',
-      'Made for both the Elmo and Pooh dolls'
+      'Made for both the Elmo and Pooh dolls',
+      'Elmo Knows Your Name released in 2005 with Sesame Workshop'
     ],
     tags: ['Desktop software', 'Connected toy', 'Personalization'],
     images: [['img/work/knows-your-name.webp', 'How it worked: install, personalize, download (illustration)']]
