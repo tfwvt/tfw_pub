@@ -36,6 +36,7 @@ window.TF_PROJECTS = [
       ['img/work/270-dumbbell.webp', 'Odds spread: Kalshi vs. forecaster ratings by district'],
       ['img/work/270-race-polls.webp', 'Race page: market odds plus every poll'],
       ['img/work/270-map-tools.webp', 'Map palette, share & embed tools and incumbents table'],
+      ['img/work/270-primary-map.webp', '2024 Republican presidential primary map with delegate counts'],
       ['img/work/270-map-2016.webp', 'The classic interactive electoral map']
     ]
   },
@@ -262,7 +263,8 @@ window.TF_PROJECTS = [
     summary: 'Kids pass molds down a conveyor belt; RFID tags trigger video of real molten steel filling the same mold — and the finished cog it produces.',
     body: [
       'Johnstown, Pennsylvania thrived in the heyday of coal mining, iron smelting and railway shipping. The heritage center’s exhibits help young visitors understand that industrial past.',
-      'In the virtual steel mill, children slide physical molds down a conveyor. An RFID reader identifies each one and plays matching footage of molten steel being poured and the resulting cog being produced. The controller hardware was wired and tested on site.'
+      'In the virtual steel mill, children slide physical molds down a conveyor. An RFID reader identifies each one and plays matching footage of molten steel being poured and the resulting cog being produced. The controller hardware was wired and tested on site.',
+      'At around the same time we also built a second exhibit for the museum, RE Fashion.'
     ],
     highlights: [
       'RFID-triggered video playback',
