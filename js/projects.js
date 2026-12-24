@@ -16,7 +16,8 @@ window.TF_PROJECTS = [
     body: [
       '270toWin is one of the web\u2019s go-to places to build your own electoral map. We help keep that experience fast, accurate and engaging — from the classic click-to-color map to a new generation of data-driven features.',
       'For the 2026 midterm cycle we built prediction-market content in partnership with Kalshi: candidate treemaps that resize with live trading prices, side-by-side odds comparisons, and market probabilities layered directly onto the Senate, House and Governor maps.',
-      "Behind the maps we handle much of the site’s day-to-day engineering: election simulations, third-party API integrations, live results processing and displays, live charting, embeds, SQL database management and the automated systems that keep it running. On election night in November 2024 it served 65 million page views, with real-time error analysis and fast fixes. We also look after the site’s CMS, SEO and ads management."
+      "Behind the maps we handle much of the site’s day-to-day engineering: election simulations, third-party API integrations, live results processing and displays, live charting, embeds, SQL database management and the automated systems that keep it running. On election night in November 2024 it served 65 million page views, with real-time error analysis and fast fixes. We also look after the site’s CMS, SEO and ads management.",
+      "Other recent work includes a Republican delegate calculator and delegate-totals pages for the 2024 primaries; live election-night results pages fed by the Decision Desk HQ API; an elected-officials lookup that finds a voter’s federal and state representatives from an address; PredictIt and Polymarket odds alongside Kalshi’s; updated House maps for mid-decade redistricting in Texas and North Carolina; and automated party totals for every state legislature."
     ],
     highlights: [
       'Live Kalshi treemaps — three on one page, each updating independently',
@@ -25,7 +26,10 @@ window.TF_PROJECTS = [
       'Odds-spread dumbbell chart comparing markets with forecaster ratings',
       'Live results on a system that served 65 million page views on election night in November 2024',
       "Election simulator and visualizer",
-      "Editable maps you can save and share, and a zoomable map of every congressional district"
+      "Editable maps you can save and share, and a zoomable map of every congressional district",
+      "A delegate calculator for the 2024 Republican primaries",
+      "Address-based lookup of federal and state elected officials",
+      "Live election-night results from the Decision Desk HQ API"
     ],
     tags: ['Data viz', 'Interactive maps', 'API integration', 'Responsive'],
     images: [
@@ -48,11 +52,11 @@ window.TF_PROJECTS = [
     title: 'Website, CMS, help portal & product UI for a health-tech company',
     category: 'sites',
     years: "2003–2020",
-    role: 'Information architecture, WordPress development, support portal, UI design, tablet kiosk management, IT administration, CTO leadership and HL7 integration',
+    role: 'Information architecture, WordPress development, support portal, UI design, tablet kiosk management, IT administration, CTO leadership and systems integration',
     caseStudy: 'work/ecaring.html',
     summary: 'A complete digital presence for a home-healthcare platform — from sitemap to WordPress build, help center, internal wiki and the CareTracker touchscreen interface, plus remote management of about 1,000 locked-down tablets in patients’ homes.',
     body: [
-      "From 2011 to 2020 we served as eCaring’s CTO, leading application and platform development. We designed internal APIs and managed integrations with electronic health record systems using HL7. We also directed eCaring’s iOS and Android apps, dashboards, data visualization and marketing tools, and its subscription and merchant-account systems.",
+      "From 2011 to 2020 we served as eCaring’s CTO, leading application and platform development. We designed internal APIs and managed integrations with electronic health record systems. We also directed eCaring’s iOS and Android apps, dashboards, data visualization and marketing tools, and its subscription and merchant-account systems.",
       'eCaring gives home-care teams real-time insight into patients’ daily lives. They needed a web presence that could speak to health systems and payers, plus the tools to support the caregivers and clinicians using the product.',
       'We planned the information architecture, built the marketing site on a custom WordPress setup their team can edit, launched a self-serve help portal and wiki, designed interface graphics for the CareTracker app, and managed their Google Workspace.',
       'We also set up the system for managing eCaring’s tablets: about 1,000 of them, in patients’ homes. Each one was locked down as a kiosk and managed remotely with Samsung Knox.',
@@ -235,10 +239,12 @@ window.TF_PROJECTS = [
     summary: 'Earth, Wind, Fire and Water zones with touch tables and custom interactives that teach high-school students about energy use and conservation.',
     body: [
       'Energy Lab was created for the National Guard and produced by Moey, Inc., working with RedPeg Marketing. The exhibit is split into four zones — Earth, Wind, Fire and Water — each teaching a different lesson about energy and conservation through hands-on interactives.',
-      'Geared toward high-school students, the whole lab travels the country inside a truck, so every piece of hardware and software had to be tough, fast to set up and reliable on the road.'
+      'Geared toward high-school students, the whole lab travels the country inside a truck, so every piece of hardware and software had to be tough, fast to set up and reliable on the road.',
+      'Our work included the exhibit’s buoyancy interactive.'
     ],
     highlights: [
       'Multi-user touch tables and custom control consoles',
+      'A hands-on buoyancy interactive',
       'Four themed zones with their own interactives and media',
       'Road-ready hardware built for a touring truck'
     ],
@@ -266,7 +272,7 @@ window.TF_PROJECTS = [
     body: [
       'Johnstown, Pennsylvania thrived in the heyday of coal mining, iron smelting and railway shipping. The heritage center’s exhibits help young visitors understand that industrial past.',
       'In the virtual steel mill, children slide physical molds down a conveyor. An RFID reader identifies each one and plays matching footage of molten steel being poured and the resulting cog being produced. The controller hardware was wired and tested on site.',
-      'At around the same time we also built a second exhibit for the museum, RE Fashion.'
+      'We also built a Metal Forging interactive for the same exhibit and, at around the same time, a second exhibit for the museum, RE Fashion.'
     ],
     highlights: [
       'RFID-triggered video playback',
@@ -336,7 +342,7 @@ window.TF_PROJECTS = [
     summary: 'A richly illustrated animal cell for a multi-touch table, built in layers so visitors can peel back membranes and explore each organelle.',
     body: [
       'Science content works best when visitors can touch it. This illustrated animal cell was built in separate layers for a touch-table interactive, letting visitors uncover the nucleus, mitochondria, Golgi apparatus and more at their own pace.',
-      "It was part of Moey’s work for the Field Museum, which also included a DNA lab."
+      "It was part of Moey’s work for the Field Museum, which also included the DNA Discovery exhibit, another project we worked on."
     ],
     highlights: ['Layered illustration built for interaction', 'Designed for large multi-touch displays'],
     tags: ['Illustration', 'Touch tables', 'Science'],
@@ -376,13 +382,13 @@ window.TF_PROJECTS = [
     category: 'media',
     years: "2007 – 2009",
     role: 'Interactive software',
-    summary: 'Interactive software for traveling health exhibits — Face Your Future, Decisions Diner, Grab-a-Bite and Supersize — that make healthy choices playful.',
+    summary: 'Interactive software for traveling health exhibits — Face Your Future, Decisions Diner, Grab-a-Bite, Supersize and Urine Town — that make healthy choices playful.',
     body: [
-      'Working with exhibit builders Advanced Animations, we developed the software behind a series of health and nutrition interactives: Face Your Future, Decisions Diner, Grab-a-Bite and Supersize.',
+      'Working with exhibit builders Advanced Animations, we developed the software behind a series of health and nutrition interactives: Face Your Future, Decisions Diner, Grab-a-Bite, Supersize and Urine Town.',
       'Each title is built for short, walk-up sessions on a busy exhibit floor.',
       "Face Your Future took a webcam photo and showed visitors what they might look like when much older. In Grab-a-Bite, a webcam tracked visitors as they sorted foods on screen before they hit the floor. In Decisions Diner, visitors built meals from food props in a kitchen setting, then scanned them with RFID to see their finished meals on screen."
     ],
-    highlights: ['Four exhibit titles for traveling health exhibitions', 'Walk-up gameplay tuned for museum floors', "Webcam aging and webcam motion games", "RFID-scanned food props in Decisions Diner"],
+    highlights: ['Five exhibit titles for traveling health exhibitions', 'Walk-up gameplay tuned for museum floors', "Webcam aging and webcam motion games", "RFID-scanned food props in Decisions Diner"],
     tags: ['Exhibit games', 'Health education'],
     images: [['img/work/face-your-future.webp', 'Face Your Future exhibit']]
   },
@@ -630,7 +636,7 @@ window.TF_PROJECTS = [
     client: 'PureStream · Whisperings Solo Piano Radio',
     title: 'Streaming radio player with member accounts',
     category: 'media',
-    years: "2009 – 2010s",
+    years: "2009 – 2011",
     role: 'Set up online streaming radio station with auto-customized playlists; streaming player design & development',
     summary: 'A pop-out streaming player for an internet radio station, with now-playing info, track history, buy links and a members-only ad-free stream.',
     body: [
@@ -727,10 +733,11 @@ window.TF_PROJECTS = [
     category: 'sites',
     years: "2002 – 2026",
     role: 'Design & programming',
-    summary: 'Sites for a family medical practice, a writer and filmmaker, an abstract artist, a day spa, a dermatology office, an historic inn and more.',
+    summary: 'Sites for a family medical practice, an emergency-management consultancy, a writer and filmmaker, an abstract artist, a day spa, a dermatology office, an historic inn and more.',
     "images": [
       ["img/work/client-sites.webp", "A site for every kind of client (illustration)"],
       ["img/work/richmond-family-medicine.webp", "Richmond Family Medicine"],
+      ["img/work/nine11-consulting.webp", "911 Consulting"],
       ["img/work/thezog-home.webp", "Robert M. Herzog (thezog.com)"],
       ["img/work/wayneherpich-home.webp", "Wayne Herpich (wayneherpich.com)"],
       ["img/work/archive/mezspa.jpg", "The Mezzanine Spa"],
@@ -740,34 +747,16 @@ window.TF_PROJECTS = [
     ],
     body: [
       "A spa, a doctor’s office and a painter each need something different from a website. Over the years we have designed and built sites for all kinds of clients, each one shaped around what that client does and who they want to reach.",
-      "In the early 2000s these included the Mezzanine Spa in SoHo, with an email newsletter and podcast; SoHo Skin & Laser Dermatology, with a guide to treatments and a detailed map; the Inn at Longshore, an historic estate on the Connecticut shore; and Greenwich Prime Trading Group, with a custom logo. Later clients included The Baseball Center NYC, the recruiter Janou Pakter and Walker Norris Capital Partners.",
-      "More recently we built a responsive site for Richmond Family Medicine, a Vermont primary-care practice, with patient-portal access; thezog.com for the novelist, screenwriter and filmmaker Robert M. Herzog; and a redesigned gallery site for the abstract artist Wayne Herpich."
+      "In the early 2000s these included the Mezzanine Spa in SoHo, with an email newsletter and podcast; SoHo Skin & Laser Dermatology, with a guide to treatments and a detailed map; the Inn at Longshore, an historic estate on the Connecticut shore; Greenwich Prime Trading Group, with a custom logo; and, in 2003–2004, Orentreich Medical Group and SkinPrint. Later clients included The Baseball Center NYC, the recruiter Janou Pakter and Walker Norris Capital Partners.",
+      "More recently we built a responsive site for Richmond Family Medicine, a Vermont primary-care practice, with patient-portal access; a mobile-first site for the emergency-management consultancy 911 Consulting, for which we also handle CMS, SEO and ads management; thezog.com for the novelist, screenwriter and filmmaker Robert M. Herzog; and a redesigned gallery site for the abstract artist Wayne Herpich."
     ],
     highlights: [
       "Health and wellness: Richmond Family Medicine, the Mezzanine Spa, SoHo Skin & Laser Dermatology and Orentreich Medical Group",
       "Places to visit: the Inn at Longshore and The Baseball Center NYC",
-      "Professional services: Greenwich Prime Trading Group, Walker Norris Capital Partners and the recruiter Janou Pakter",
+      "Professional services: 911 Consulting, Greenwich Prime Trading Group, Walker Norris Capital Partners and the recruiter Janou Pakter",
       "Writers and artists: Robert M. Herzog, Wayne Herpich and several fine artists"
     ],
     tags: ['Web development', 'Small business', 'Artists'],
-  },
-  {
-    slug: 'small-business',
-    client: '911 Consulting',
-    title: 'A responsive site for an emergency-management consultancy',
-    category: 'sites',
-    years: "2022 – 2026",
-    role: 'Web design & development',
-    summary: 'A clean, mobile-first website that loads fast, reads clearly and is easy for a small team to keep current.',
-    body: [
-      'Not every project is a data platform. For 911 Consulting, an emergency-management consultancy, we built a responsive site with clear service information and a layout that works on any device.',
-      "For 911 Consulting we also handle CMS management, SEO and ads management."
-    ],
-    highlights: ['Mobile-first responsive layout', 'Clear, scannable service information', "CMS, SEO and ads management for 911 Consulting"],
-    tags: ['Responsive', 'Small business'],
-    images: [
-      ['img/work/nine11-consulting.webp', '911 Consulting']
-    ]
   },
 
   {
