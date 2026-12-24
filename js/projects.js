@@ -579,14 +579,14 @@ window.TF_PROJECTS = [
   {
     slug: 'knows-your-name',
     client: 'Fisher-Price',
-    title: 'Elmo Knows Your Name: setup tools for a talking toy',
+    title: 'Elmo Knows Your Name & Pooh Knows Your Name: setup tools for talking toys',
     category: 'media',
     years: '2005',
     role: 'Installation & setup tools',
     credit: 'Produced through Marshad Technology Group',
-    summary: 'The installation and setup tools that let Elmo, and Pooh in Pooh Knows Your Name, say a child’s own name when talking to them.',
+    summary: 'The installation and setup tools that let Elmo and Pooh say a child’s own name when talking to them.',
     body: [
-      'Fisher-Price, a Mattel company, released Elmo Knows Your Name in 2005 in partnership with Sesame Workshop, followed by Pooh Knows Your Name, and we made a third setup CD-ROM for a Dora doll. They are plush dolls that talk to a child by name. Working through Marshad Technology Group, we made the installation and setup tools that get the name from a family’s computer into the doll.',
+      'Fisher-Price, a Mattel company, released Elmo Knows Your Name in 2005 in partnership with Sesame Workshop, followed by Pooh Knows Your Name. Both are plush dolls that talk to a child by name. Working through Marshad Technology Group, we made the installation and setup tools that get the name from a family’s computer into the doll.',
       'Parents installed the program on the family computer, picked from a list of more than 15,000 names, and added details like a birthday or favorite color. Then they connected the doll with a USB cable and downloaded the settings, and could come back to change them at any time.'
     ],
     highlights: [
@@ -594,7 +594,7 @@ window.TF_PROJECTS = [
       'More than 15,000 names to choose from',
       'Step-by-step personalization, from favorite color to songs, stories, games and a daily planner',
       'Settings downloaded to the doll over USB',
-      'Setup CD-ROMs for the Elmo, Pooh and Dora dolls',
+      'Setup CD-ROMs for the Elmo and Pooh dolls',
       'Elmo Knows Your Name released in 2005 with Sesame Workshop'
     ],
     tags: ['Desktop software', 'Connected toy', 'Personalization'],
