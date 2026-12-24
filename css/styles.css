@@ -660,16 +660,12 @@ strong { font-weight: 600; }
 .project-body p { margin: 0 0 1rem; color: var(--muted); font-size: 0.95rem; line-height: 1.55; }
 .project-body .tags { margin-top: auto; }
 
-/* Work page: case studies as a half-width pair, then three per row */
+/* Work page: three per row */
 .project-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .project-grid .project { grid-column: span 2; }
-.project-grid .project-lg { grid-column: span 3; }
-.project-grid .project-lg .project-thumb { aspect-ratio: 16 / 10; }
 @media (max-width: 960px) {
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .project-grid .project,
-  .project-grid .project-lg { grid-column: span 1; }
-  .project-grid .project-lg .project-thumb { aspect-ratio: 4 / 3; }
+  .project-grid .project { grid-column: span 1; }
 }
 @media (max-width: 620px) {
   .project-grid { grid-template-columns: minmax(0, 1fr); }

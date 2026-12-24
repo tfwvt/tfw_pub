@@ -196,12 +196,7 @@ window.TF_PROJECTS = [
     tags: ['Networked exhibits', 'CMS', 'Kiosk UI'],
     credit: 'Produced by Moey, Inc. Interpretation and design by Argyle Design, Inc. Photos courtesy of Moey, Inc.',
     images: [
-      ['img/work/kidtropolis-entrance.webp', 'Welcome to Kidtropolis'],
-      ['img/work/kidtropolis-atm.webp', 'Kidtropolis ATM'],
-      ['img/work/kidtropolis-kiosk.webp', 'Job and shop kiosks'],
-      ['img/work/kidtropolis-bank.webp', 'Banking in action'],
-      ['img/work/kidtropolis-crowd.webp', 'Busy day at the bank'],
-      ['img/work/kidtropolis-news.webp', 'The Kidtropolis news station']
+      ['img/work/kidtropolis-entrance.webp', 'Welcome to Kidtropolis']
     ]
   },
   {
@@ -251,11 +246,7 @@ window.TF_PROJECTS = [
     tags: ['Touch tables', 'Custom hardware', 'Touring exhibit'],
     credit: 'Produced by Moey, Inc. with RedPeg Marketing. Photos courtesy of Moey, Inc.',
     images: [
-      ['img/work/energylab-table.webp', 'Fire zone touch table'],
       ['img/work/energylab-hall.webp', 'The Wind zone'],
-      ['img/work/energylab-crowd.webp', 'Students at the Water table'],
-      ['img/work/energylab-console.webp', 'Hands-on control console'],
-      ['img/work/energylab-kiosks.webp', 'Interactive kiosks'],
       ['img/work/energylab-fire.webp', 'Fire zone'],
       ['img/work/energylab-water.webp', 'Water zone'],
       ['img/work/energylab-truck.webp', 'The Energy Lab truck']
@@ -286,7 +277,6 @@ window.TF_PROJECTS = [
       ['img/work/jaha-screen.webp', 'Mold station screen'],
       ['img/work/jaha-mold.webp', 'Mold with RFID tag'],
       ['img/work/jaha-cog.webp', 'The finished cog'],
-      ['img/work/lab-wiring.webp', 'Controller board wiring'],
       ['img/work/lab-boards.webp', 'Custom I/O boards during install']
     ]
   },
